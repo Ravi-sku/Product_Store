@@ -33,7 +33,7 @@ export const useProductstore=create((set)=>({
             method:"DELETE"
         })
         const data=await res.json()
-        console.log(data);
+    
         
         if(!data.success) return {success: false,message:data.message}
         set((state)=>({

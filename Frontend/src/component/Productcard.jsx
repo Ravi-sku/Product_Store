@@ -69,7 +69,6 @@ const Productcard = ({product}) => {
             <Text fontWeight={"bold"} fontSize={"xl"} color={"textcolor"} mb={4}>${product.price}</Text>
             <HStack spacing={2}>
                 <IconButton icon={<EditIcon />} colorScheme='blue' onClick={()=>{
-                    console.log("Clicked Product:", product);
                     setupdatedProduct({...product})
                     onOpen()}}/>
                 <IconButton icon={<DeleteIcon />} colorScheme='red' onClick={()=>handledeleteproduct(product._id)}/>
