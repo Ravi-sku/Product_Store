@@ -10,8 +10,6 @@ const Productcard = ({product}) => {
     const toast =useToast()
     const { isOpen, onOpen, onClose } = useDisclosure()
     const [updatedProduct,setupdatedProduct]=useState(product)
-    console.log("PRODUCTION PRODUCTCARD:", product);
-    
     
     const handledeleteproduct=async(pid)=>{
         const {success,message}=await deleteproduct(pid)
