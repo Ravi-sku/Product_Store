@@ -8,12 +8,12 @@ import path from 'path'
 
 
 dotenv.config()
+const PORT=process.env.PORT
 const app=express()
 const __dirname =path.resolve();
 app.use(express.json())
 
-console.log("NODE ENV:", process.env.NODE_ENV);
-console.log("SERVER FILE RUNNING");
+
 
 app.use('/api/product',productroute)
 
@@ -25,7 +25,7 @@ if(process.env.NODE_ENV === "production"){
 }
 
 
-app.listen(5000,()=>{
+app.listen(PORT,()=>{
     connectDB()
-    console.log("app is listen on port 5000");
+    console.log(`Server is running on PORT ${PORT}`);
 })
