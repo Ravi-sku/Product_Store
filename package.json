@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "cross-env NODE_ENV=devlopment nodemon backend/server.js ",
+    "dev": "cross-env NODE_ENV=devlopment nodemon Backend/server.js ",
     "build": "npm install && npm install --prefix Frontend && npm run build --prefix Frontend",
-    "start": "cross-env NODE_ENV=production node backend/server.js"
+    "start": "cross-env NODE_ENV=production node Backend/server.js"
   },
   "keywords": [],
   "author": "",
